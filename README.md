@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Kayo 👨‍💻
 
-🎓 Estudante de **Bacharelado em Ciência e Tecnologia** na **UFABC**  
+🎓 Estudante de **Analise e desenvolvimento de sistemas** na **FIAP**  
 📚 Apaixonado por aprender e compartilhar conhecimento em **programação e tecnologia**  
 💼 Buscando se tornar um **desenvolvedor melhor**  
 🎯 Foco atual: **Golang**, **Node.js**, **DDD**, **Typescript**, **AWS** e **desenvolvimento Full Stack**
